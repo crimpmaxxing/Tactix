@@ -1,71 +1,71 @@
 {
- "generated": "2026-11-27T22:13:31+08:00",
- "games": 1424,
- "games_with_eval": 1424,
+ "generated": "2026-11-29T22:33:26+08:00",
+ "games": 1432,
+ "games_with_eval": 1432,
  "totals": {
-  "win": 731,
-  "draw": 86,
-  "loss": 607
+  "win": 736,
+  "draw": 87,
+  "loss": 609
  },
  "by_color": {
   "white": {
-   "win": 373,
+   "win": 375,
    "draw": 45,
-   "loss": 294
+   "loss": 296
   },
   "black": {
-   "win": 358,
-   "draw": 41,
+   "win": 361,
+   "draw": 42,
    "loss": 313
   }
  },
  "by_time_class": {
   "blitz": {
-   "win": 343,
+   "win": 345,
    "draw": 29,
-   "loss": 311
+   "loss": 312
   },
   "rapid": {
-   "win": 388,
-   "draw": 57,
-   "loss": 296
+   "win": 391,
+   "draw": 58,
+   "loss": 297
   }
  },
  "win_how": {
-  "認輸": 330,
+  "認輸": 335,
   "將死": 252,
   "超時": 76,
   "棄局": 73
  },
  "loss_how": {
-  "將死": 459,
-  "超時": 123,
+  "將死": 460,
+  "超時": 124,
   "認輸": 19,
   "棄局": 6
  },
  "draw_how": {
   "逼和": 34,
-  "三次重複": 29,
+  "三次重複": 30,
   "子力不足": 10,
   "協議和棋": 7,
   "超時（子力不足）": 6
  },
  "big_advantage": {
-  "games": 1113,
-  "win": 686,
+  "games": 1120,
+  "win": 691,
   "draw": 69,
-  "loss": 358
+  "loss": 360
  },
  "big_disadvantage": {
-  "games": 994,
-  "win": 327,
-  "draw": 73,
-  "loss": 594
+  "games": 999,
+  "win": 329,
+  "draw": 74,
+  "loss": 596
  },
  "accuracy": {
   "mean": 86.5,
   "blitz": 86.7,
-  "rapid": 86.3,
+  "rapid": 86.4,
   "by_month": [
    {
     "month": "2025-11",
@@ -119,41 +119,41 @@
    },
    {
     "month": "2026-11",
-    "games": 120,
-    "mean": 88.0
+    "games": 128,
+    "mean": 87.9
    }
   ]
  },
  "blunder_rate_by_move": [
   {
    "bucket": "1–10",
-   "moves": 14048,
-   "blunders": 676,
-   "per100": 4.81
+   "moves": 14128,
+   "blunders": 678,
+   "per100": 4.8
   },
   {
    "bucket": "11–20",
-   "moves": 12970,
-   "blunders": 1340,
-   "per100": 10.33
+   "moves": 13045,
+   "blunders": 1352,
+   "per100": 10.36
   },
   {
    "bucket": "21–30",
-   "moves": 10022,
-   "blunders": 836,
-   "per100": 8.34
+   "moves": 10087,
+   "blunders": 844,
+   "per100": 8.37
   },
   {
    "bucket": "31–40",
-   "moves": 6262,
+   "moves": 6299,
    "blunders": 348,
-   "per100": 5.56
+   "per100": 5.52
   },
   {
    "bucket": "41+",
-   "moves": 6276,
+   "moves": 6292,
    "blunders": 244,
-   "per100": 3.89
+   "per100": 3.88
   }
  ],
  "by_hour": {
@@ -170,8 +170,8 @@
    "score": 0.541
   },
   "18–24": {
-   "games": 762,
-   "score": 0.541
+   "games": 770,
+   "score": 0.542
   }
  },
  "by_rating_diff": {
@@ -184,8 +184,8 @@
    "score": 0.891
   },
   "±50": {
-   "games": 1346,
-   "score": 0.543
+   "games": 1354,
+   "score": 0.544
   },
   "+50~+200": {
    "games": 36,
@@ -198,21 +198,21 @@
  },
  "after_result": {
   "win": {
-   "games": 538,
-   "score": 0.555
+   "games": 542,
+   "score": 0.556
   },
   "draw": {
-   "games": 70,
-   "score": 0.579
+   "games": 71,
+   "score": 0.585
   },
   "loss": {
-   "games": 535,
+   "games": 537,
    "score": 0.548
   }
  },
  "low_clock": {
-  "games": 300,
-  "score": 0.257
+  "games": 301,
+  "score": 0.256
  },
  "streak": {
   "win": 11,
@@ -221,14 +221,14 @@
  "avg_moves": 34.8,
  "rating": {
   "rapid": {
-   "now": 1059,
-   "peak": 1059,
-   "change_30d": 0
+   "now": 1083,
+   "peak": 1083,
+   "change_30d": 24
   },
   "blitz": {
-   "now": 931,
+   "now": 946,
    "peak": 947,
-   "change_30d": 76
+   "change_30d": 116
   }
  },
  "params": {

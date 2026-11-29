@@ -1,13 +1,13 @@
 {
-  "generated": "2026-11-27T22:13:29+08:00",
+  "generated": "2026-11-29T22:33:24+08:00",
   "username": "LHTN27",
   "totals": {
-    "games": 1424,
-    "blitz": 683,
-    "rapid": 741,
-    "win": 731,
-    "draw": 86,
-    "loss": 607
+    "games": 1432,
+    "blitz": 686,
+    "rapid": 746,
+    "win": 736,
+    "draw": 87,
+    "loss": 609
   },
   "rating_history": [
     {
@@ -7129,24 +7129,64 @@
       "date": "2026-11-26",
       "time_class": "blitz",
       "rating": 931
+    },
+    {
+      "date": "2026-11-29",
+      "time_class": "blitz",
+      "rating": 931
+    },
+    {
+      "date": "2026-11-29",
+      "time_class": "blitz",
+      "rating": 938
+    },
+    {
+      "date": "2026-11-29",
+      "time_class": "blitz",
+      "rating": 946
+    },
+    {
+      "date": "2026-11-29",
+      "time_class": "rapid",
+      "rating": 1072
+    },
+    {
+      "date": "2026-11-29",
+      "time_class": "rapid",
+      "rating": 1060
+    },
+    {
+      "date": "2026-11-29",
+      "time_class": "rapid",
+      "rating": 1060
+    },
+    {
+      "date": "2026-11-29",
+      "time_class": "rapid",
+      "rating": 1072
+    },
+    {
+      "date": "2026-11-29",
+      "time_class": "rapid",
+      "rating": 1083
     }
   ],
   "blunders": {
     "per_game": 2.42,
     "by_category": {
-      "hanging": 923,
-      "missed_threat": 418,
-      "missed_tactic": 910,
-      "endgame": 208,
-      "other": 981
+      "hanging": 926,
+      "missed_threat": 419,
+      "missed_tactic": 917,
+      "endgame": 209,
+      "other": 991
     },
     "with_time_pressure": 195,
     "by_phase": {
-      "opening": 676,
-      "middlegame": 2318,
-      "endgame": 446
+      "opening": 678,
+      "middlegame": 2337,
+      "endgame": 447
     },
-    "mistakes": 2890
+    "mistakes": 2905
   },
   "openings": [
     {
@@ -7202,13 +7242,13 @@
       "family": "Vienna Game",
       "name": "Vienna Game Falkbeer Vienna Gambit",
       "color": "white",
-      "games": 95,
-      "win": 52,
+      "games": 96,
+      "win": 53,
       "draw": 4,
       "loss": 39,
-      "score": 0.568,
-      "avg_wp_after_move10": 69.8,
-      "first_blunder_move_avg": 11.9,
+      "score": 0.573,
+      "avg_wp_after_move10": 70.0,
+      "first_blunder_move_avg": 12.1,
       "common_mistakes": [
         {
           "move_no": 5,
@@ -7641,6 +7681,27 @@
       "common_mistakes": []
     },
     {
+      "family": "Caro Kann Defense",
+      "name": "Caro Kann Defense Breyer Variation",
+      "color": "black",
+      "games": 9,
+      "win": 6,
+      "draw": 0,
+      "loss": 3,
+      "score": 0.667,
+      "avg_wp_after_move10": 45.6,
+      "first_blunder_move_avg": 14.4,
+      "common_mistakes": [
+        {
+          "move_no": 28,
+          "san": "Qh6+",
+          "better_san": "Be6",
+          "count": 2,
+          "fen": "4Q3/1B3pkp/p5p1/4N3/6b1/1P6/P4PPK/2q5 b - - 1 28"
+        }
+      ]
+    },
+    {
       "family": "French Defense",
       "name": "French Defense Knight Variation",
       "color": "white",
@@ -7678,27 +7739,6 @@
       "avg_wp_after_move10": 61.5,
       "first_blunder_move_avg": 9.6,
       "common_mistakes": []
-    },
-    {
-      "family": "Caro Kann Defense",
-      "name": "Caro Kann Defense Breyer Variation",
-      "color": "black",
-      "games": 8,
-      "win": 5,
-      "draw": 0,
-      "loss": 3,
-      "score": 0.625,
-      "avg_wp_after_move10": 46.1,
-      "first_blunder_move_avg": 14.3,
-      "common_mistakes": [
-        {
-          "move_no": 28,
-          "san": "Qh6+",
-          "better_san": "Be6",
-          "count": 2,
-          "fen": "4Q3/1B3pkp/p5p1/4N3/6b1/1P6/P4PPK/2q5 b - - 1 28"
-        }
-      ]
     },
     {
       "family": "Caro Kann Defense",
@@ -7921,6 +7961,19 @@
       "common_mistakes": []
     },
     {
+      "family": "Caro Kann Defense",
+      "name": "Caro Kann Defense Fantasy Variation",
+      "color": "black",
+      "games": 5,
+      "win": 3,
+      "draw": 1,
+      "loss": 1,
+      "score": 0.7,
+      "avg_wp_after_move10": 16.4,
+      "first_blunder_move_avg": 7.3,
+      "common_mistakes": []
+    },
+    {
       "family": "Dutch Defense",
       "name": "Dutch Defense Classical Rubinstein Variation",
       "color": "black",
@@ -7931,6 +7984,19 @@
       "score": 0.3,
       "avg_wp_after_move10": 50.7,
       "first_blunder_move_avg": 10.2,
+      "common_mistakes": []
+    },
+    {
+      "family": "Nimzowitsch Larsen Attack",
+      "name": "Nimzowitsch Larsen Attack Classical Variation",
+      "color": "black",
+      "games": 5,
+      "win": 2,
+      "draw": 0,
+      "loss": 3,
+      "score": 0.4,
+      "avg_wp_after_move10": 44.0,
+      "first_blunder_move_avg": 10.4,
       "common_mistakes": []
     },
     {
@@ -7973,6 +8039,19 @@
       "common_mistakes": []
     },
     {
+      "family": "Scandinavian Defense",
+      "name": "Scandinavian Defense Mieses Kotrc Main Line",
+      "color": "white",
+      "games": 5,
+      "win": 2,
+      "draw": 0,
+      "loss": 3,
+      "score": 0.4,
+      "avg_wp_after_move10": 47.4,
+      "first_blunder_move_avg": 19.0,
+      "common_mistakes": []
+    },
+    {
       "family": "Vienna Game",
       "name": "Vienna Game Max Lange Vienna Gambit",
       "color": "white",
@@ -7996,19 +8075,6 @@
       "score": 0.375,
       "avg_wp_after_move10": 55.4,
       "first_blunder_move_avg": 20.0,
-      "common_mistakes": []
-    },
-    {
-      "family": "Caro Kann Defense",
-      "name": "Caro Kann Defense Fantasy Variation",
-      "color": "black",
-      "games": 4,
-      "win": 3,
-      "draw": 0,
-      "loss": 1,
-      "score": 0.75,
-      "avg_wp_after_move10": 20.6,
-      "first_blunder_move_avg": 8.0,
       "common_mistakes": []
     },
     {
@@ -8051,19 +8117,6 @@
       "common_mistakes": []
     },
     {
-      "family": "Nimzowitsch Larsen Attack",
-      "name": "Nimzowitsch Larsen Attack Classical Variation",
-      "color": "black",
-      "games": 4,
-      "win": 1,
-      "draw": 0,
-      "loss": 3,
-      "score": 0.25,
-      "avg_wp_after_move10": 47.1,
-      "first_blunder_move_avg": 10.2,
-      "common_mistakes": []
-    },
-    {
       "family": "Reti Opening",
       "name": "Reti Opening",
       "color": "black",
@@ -8100,19 +8153,6 @@
       "score": 0.625,
       "avg_wp_after_move10": 41.0,
       "first_blunder_move_avg": 8.8,
-      "common_mistakes": []
-    },
-    {
-      "family": "Scandinavian Defense",
-      "name": "Scandinavian Defense Mieses Kotrc Main Line",
-      "color": "white",
-      "games": 4,
-      "win": 1,
-      "draw": 0,
-      "loss": 3,
-      "score": 0.25,
-      "avg_wp_after_move10": 45.2,
-      "first_blunder_move_avg": 20.8,
       "common_mistakes": []
     },
     {
@@ -9098,6 +9138,19 @@
     },
     {
       "family": "Caro Kann Defense",
+      "name": "Caro Kann Defense Advance Van der Wiel Dreyev Defense",
+      "color": "black",
+      "games": 1,
+      "win": 1,
+      "draw": 0,
+      "loss": 0,
+      "score": 1.0,
+      "avg_wp_after_move10": 65.7,
+      "first_blunder_move_avg": 11.0,
+      "common_mistakes": []
+    },
+    {
+      "family": "Caro Kann Defense",
       "name": "Caro Kann Defense Advance Variation",
       "color": "black",
       "games": 1,
@@ -9471,6 +9524,19 @@
       "score": 0.0,
       "avg_wp_after_move10": 38.3,
       "first_blunder_move_avg": 14.0,
+      "common_mistakes": []
+    },
+    {
+      "family": "French Defense",
+      "name": "French Defense Exchange Variation",
+      "color": "white",
+      "games": 1,
+      "win": 0,
+      "draw": 0,
+      "loss": 1,
+      "score": 0.0,
+      "avg_wp_after_move10": 57.0,
+      "first_blunder_move_avg": 9.0,
       "common_mistakes": []
     },
     {
@@ -10212,6 +10278,19 @@
       "score": 0.0,
       "avg_wp_after_move10": 55.0,
       "first_blunder_move_avg": 12.0,
+      "common_mistakes": []
+    },
+    {
+      "family": "Three Knights Opening",
+      "name": "Three Knights Opening Steinitz Defense",
+      "color": "white",
+      "games": 1,
+      "win": 0,
+      "draw": 0,
+      "loss": 1,
+      "score": 0.0,
+      "avg_wp_after_move10": 50.6,
+      "first_blunder_move_avg": 16.0,
       "common_mistakes": []
     },
     {
