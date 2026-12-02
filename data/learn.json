@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T22:03:50",
+ "generated": "2026-12-02T22:04:15",
  "levels": [
   0.05,
   0.02,
@@ -8,7 +8,7 @@
  ],
  "repertoires": {
   "w-vgambit": {
-   "weight": 0.5,
+   "weight": 0.5003,
    "chapters": [
     {
      "id": "c1",
@@ -281,7 +281,7 @@
    ]
   },
   "b4-caro": {
-   "weight": 0.3377,
+   "weight": 0.3375,
    "chapters": [
     {
      "id": "c1",
@@ -456,7 +456,7 @@
    ]
   },
   "bd-slav": {
-   "weight": 0.101,
+   "weight": 0.1009,
    "chapters": [
     {
      "id": "c1",
@@ -662,7 +662,7 @@
    ]
   },
   "bo-system": {
-   "weight": 0.0613,
+   "weight": 0.0612,
    "chapters": [
     {
      "id": "c1",
