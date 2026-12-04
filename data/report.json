@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-02T22:04:10+08:00",
+  "generated": "2026-12-04T12:03:22+08:00",
   "username": "LHTN27",
   "totals": {
-    "games": 1437,
-    "blitz": 691,
+    "games": 1439,
+    "blitz": 693,
     "rapid": 746,
     "win": 737,
     "draw": 87,
-    "loss": 613
+    "loss": 615
   },
   "rating_history": [
     {
@@ -7194,24 +7194,34 @@
       "date": "2026-12-02",
       "time_class": "blitz",
       "rating": 923
+    },
+    {
+      "date": "2026-12-04",
+      "time_class": "blitz",
+      "rating": 915
+    },
+    {
+      "date": "2026-12-04",
+      "time_class": "blitz",
+      "rating": 906
     }
   ],
   "blunders": {
     "per_game": 2.42,
     "by_category": {
-      "hanging": 928,
+      "hanging": 929,
       "missed_threat": 421,
-      "missed_tactic": 922,
+      "missed_tactic": 924,
       "endgame": 209,
-      "other": 994
+      "other": 995
     },
     "with_time_pressure": 195,
     "by_phase": {
-      "opening": 678,
-      "middlegame": 2349,
+      "opening": 680,
+      "middlegame": 2351,
       "endgame": 447
     },
-    "mistakes": 2919
+    "mistakes": 2924
   },
   "openings": [
     {
@@ -8242,6 +8252,19 @@
     },
     {
       "family": "Caro Kann Defense",
+      "name": "Caro Kann Defense Advance Short Variation with",
+      "color": "black",
+      "games": 3,
+      "win": 0,
+      "draw": 0,
+      "loss": 3,
+      "score": 0.0,
+      "avg_wp_after_move10": 51.6,
+      "first_blunder_move_avg": 17.5,
+      "common_mistakes": []
+    },
+    {
+      "family": "Caro Kann Defense",
       "name": "Caro Kann Defense Main Line",
       "color": "black",
       "games": 3,
@@ -8531,19 +8554,6 @@
     },
     {
       "family": "Caro Kann Defense",
-      "name": "Caro Kann Defense Advance Short Variation with",
-      "color": "black",
-      "games": 2,
-      "win": 0,
-      "draw": 0,
-      "loss": 2,
-      "score": 0.0,
-      "avg_wp_after_move10": 56.0,
-      "first_blunder_move_avg": 17.5,
-      "common_mistakes": []
-    },
-    {
-      "family": "Caro Kann Defense",
       "name": "Caro Kann Defense Advance Van der Wiel Attack",
       "color": "black",
       "games": 2,
@@ -8631,6 +8641,19 @@
       "score": 0.0,
       "avg_wp_after_move10": 45.1,
       "first_blunder_move_avg": 18.0,
+      "common_mistakes": []
+    },
+    {
+      "family": "Caro Kann Defense",
+      "name": "Caro Kann Defense Two Knights Attack",
+      "color": "white",
+      "games": 2,
+      "win": 1,
+      "draw": 0,
+      "loss": 1,
+      "score": 0.5,
+      "avg_wp_after_move10": 73.5,
+      "first_blunder_move_avg": 6.5,
       "common_mistakes": []
     },
     {
@@ -9263,19 +9286,6 @@
       "score": 0.5,
       "avg_wp_after_move10": 50.5,
       "first_blunder_move_avg": 15.0,
-      "common_mistakes": []
-    },
-    {
-      "family": "Caro Kann Defense",
-      "name": "Caro Kann Defense Two Knights Attack",
-      "color": "white",
-      "games": 1,
-      "win": 1,
-      "draw": 0,
-      "loss": 0,
-      "score": 1.0,
-      "avg_wp_after_move10": 90.6,
-      "first_blunder_move_avg": 7.0,
       "common_mistakes": []
     },
     {
