@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-04T22:01:35+08:00",
+  "generated": "2026-12-06T12:01:47+08:00",
   "username": "LHTN27",
   "totals": {
-    "games": 1439,
-    "blitz": 693,
+    "games": 1440,
+    "blitz": 694,
     "rapid": 746,
-    "win": 737,
+    "win": 738,
     "draw": 87,
     "loss": 615
   },
@@ -7204,6 +7204,11 @@
       "date": "2026-12-04",
       "time_class": "blitz",
       "rating": 906
+    },
+    {
+      "date": "2026-12-05",
+      "time_class": "blitz",
+      "rating": 914
     }
   ],
   "blunders": {
@@ -7221,7 +7226,7 @@
       "middlegame": 2351,
       "endgame": 447
     },
-    "mistakes": 2924
+    "mistakes": 2926
   },
   "openings": [
     {
@@ -9337,6 +9342,19 @@
       "loss": 1,
       "score": 0.0,
       "avg_wp_after_move10": 46.8,
+      "first_blunder_move_avg": null,
+      "common_mistakes": []
+    },
+    {
+      "family": "Closed Sicilian Defense",
+      "name": "Closed Sicilian Defense Grand Prix Variation",
+      "color": "white",
+      "games": 1,
+      "win": 1,
+      "draw": 0,
+      "loss": 0,
+      "score": 1.0,
+      "avg_wp_after_move10": 93.7,
       "first_blunder_move_avg": null,
       "common_mistakes": []
     },

@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-04T22:01:38+08:00",
- "games": 1439,
- "games_with_eval": 1439,
+ "generated": "2026-12-06T12:01:50+08:00",
+ "games": 1440,
+ "games_with_eval": 1440,
  "totals": {
-  "win": 737,
+  "win": 738,
   "draw": 87,
   "loss": 615
  },
  "by_color": {
   "white": {
-   "win": 376,
+   "win": 377,
    "draw": 45,
    "loss": 299
   },
@@ -21,7 +21,7 @@
  },
  "by_time_class": {
   "blitz": {
-   "win": 346,
+   "win": 347,
    "draw": 29,
    "loss": 318
   },
@@ -32,7 +32,7 @@
   }
  },
  "win_how": {
-  "認輸": 335,
+  "認輸": 336,
   "將死": 253,
   "超時": 76,
   "棄局": 73
@@ -51,8 +51,8 @@
   "超時（子力不足）": 6
  },
  "big_advantage": {
-  "games": 1123,
-  "win": 692,
+  "games": 1124,
+  "win": 693,
   "draw": 69,
   "loss": 362
  },
@@ -124,21 +124,21 @@
    },
    {
     "month": "2026-12",
-    "games": 3,
-    "mean": 83.9
+    "games": 4,
+    "mean": 84.7
    }
   ]
  },
  "blunder_rate_by_move": [
   {
    "bucket": "1–10",
-   "moves": 14198,
+   "moves": 14208,
    "blunders": 680,
    "per100": 4.79
   },
   {
    "bucket": "11–20",
-   "moves": 13115,
+   "moves": 13118,
    "blunders": 1363,
    "per100": 10.39
   },
@@ -175,8 +175,8 @@
    "score": 0.537
   },
   "18–24": {
-   "games": 770,
-   "score": 0.542
+   "games": 771,
+   "score": 0.543
   }
  },
  "by_rating_diff": {
@@ -189,7 +189,7 @@
    "score": 0.891
   },
   "±50": {
-   "games": 1361,
+   "games": 1362,
    "score": 0.542
   },
   "+50~+200": {
@@ -231,9 +231,9 @@
    "change_30d": 24
   },
   "blitz": {
-   "now": 906,
+   "now": 914,
    "peak": 947,
-   "change_30d": 60
+   "change_30d": 14
   }
  },
  "params": {
