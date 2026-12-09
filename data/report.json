@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-07T15:11:21+08:00",
+  "generated": "2026-12-09T22:05:17+08:00",
   "username": "LHTN27",
   "totals": {
-    "games": 1455,
-    "blitz": 709,
+    "games": 1468,
+    "blitz": 722,
     "rapid": 746,
-    "win": 743,
+    "win": 751,
     "draw": 89,
-    "loss": 623
+    "loss": 628
   },
   "rating_history": [
     {
@@ -7284,37 +7284,102 @@
       "date": "2026-12-07",
       "time_class": "blitz",
       "rating": 891
+    },
+    {
+      "date": "2026-12-09",
+      "time_class": "blitz",
+      "rating": 899
+    },
+    {
+      "date": "2026-12-09",
+      "time_class": "blitz",
+      "rating": 907
+    },
+    {
+      "date": "2026-12-09",
+      "time_class": "blitz",
+      "rating": 915
+    },
+    {
+      "date": "2026-12-09",
+      "time_class": "blitz",
+      "rating": 923
+    },
+    {
+      "date": "2026-12-09",
+      "time_class": "blitz",
+      "rating": 915
+    },
+    {
+      "date": "2026-12-09",
+      "time_class": "blitz",
+      "rating": 924
+    },
+    {
+      "date": "2026-12-09",
+      "time_class": "blitz",
+      "rating": 932
+    },
+    {
+      "date": "2026-12-09",
+      "time_class": "blitz",
+      "rating": 940
+    },
+    {
+      "date": "2026-12-09",
+      "time_class": "blitz",
+      "rating": 932
+    },
+    {
+      "date": "2026-12-09",
+      "time_class": "blitz",
+      "rating": 924
+    },
+    {
+      "date": "2026-12-09",
+      "time_class": "blitz",
+      "rating": 916
+    },
+    {
+      "date": "2026-12-09",
+      "time_class": "blitz",
+      "rating": 908
+    },
+    {
+      "date": "2026-12-09",
+      "time_class": "blitz",
+      "rating": 916
     }
   ],
   "blunders": {
-    "per_game": 2.41,
+    "per_game": 2.42,
     "by_category": {
-      "hanging": 935,
-      "missed_threat": 426,
-      "missed_tactic": 928,
-      "endgame": 213,
-      "other": 1010
+      "hanging": 948,
+      "missed_threat": 427,
+      "missed_tactic": 941,
+      "endgame": 216,
+      "other": 1021
     },
-    "with_time_pressure": 199,
+    "with_time_pressure": 203,
     "by_phase": {
-      "opening": 685,
-      "middlegame": 2375,
-      "endgame": 452
+      "opening": 693,
+      "middlegame": 2399,
+      "endgame": 461
     },
-    "mistakes": 2960
+    "mistakes": 2979
   },
   "openings": [
     {
       "family": "Caro Kann Defense",
       "name": "Caro Kann Defense",
       "color": "black",
-      "games": 260,
-      "win": 132,
+      "games": 263,
+      "win": 134,
       "draw": 20,
-      "loss": 108,
-      "score": 0.546,
-      "avg_wp_after_move10": 48.3,
-      "first_blunder_move_avg": 12.9,
+      "loss": 109,
+      "score": 0.548,
+      "avg_wp_after_move10": 48.1,
+      "first_blunder_move_avg": 12.8,
       "common_mistakes": [
         {
           "move_no": 3,
@@ -7427,12 +7492,12 @@
       "family": "Dutch Defense",
       "name": "Dutch Defense",
       "color": "black",
-      "games": 69,
-      "win": 31,
+      "games": 70,
+      "win": 32,
       "draw": 3,
       "loss": 35,
-      "score": 0.471,
-      "avg_wp_after_move10": 41.0,
+      "score": 0.479,
+      "avg_wp_after_move10": 41.2,
       "first_blunder_move_avg": 14.5,
       "common_mistakes": []
     },
@@ -7482,19 +7547,19 @@
       "family": "Vienna Game",
       "name": "Vienna Game Max Lange Defense",
       "color": "white",
-      "games": 59,
-      "win": 36,
+      "games": 60,
+      "win": 37,
       "draw": 3,
       "loss": 20,
-      "score": 0.636,
-      "avg_wp_after_move10": 52.8,
+      "score": 0.642,
+      "avg_wp_after_move10": 53.6,
       "first_blunder_move_avg": 9.0,
       "common_mistakes": [
         {
           "move_no": 4,
           "san": "f4",
           "better_san": "d3",
-          "count": 9,
+          "count": 10,
           "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/2N5/PPPP1PPP/R1BQK1NR w KQkq - 4 4"
         },
         {
@@ -7559,14 +7624,21 @@
       "family": "Scandinavian Defense",
       "name": "Scandinavian Defense Mieses Kotrc Variation",
       "color": "white",
-      "games": 53,
-      "win": 29,
+      "games": 56,
+      "win": 31,
       "draw": 6,
-      "loss": 18,
-      "score": 0.604,
-      "avg_wp_after_move10": 68.9,
+      "loss": 19,
+      "score": 0.607,
+      "avg_wp_after_move10": 69.2,
       "first_blunder_move_avg": 13.2,
       "common_mistakes": [
+        {
+          "move_no": 5,
+          "san": "Nf3",
+          "better_san": "d4",
+          "count": 2,
+          "fen": "rn2kbnr/ppp1pppp/8/4q3/6b1/2N5/PPPPBPPP/R1BQK1NR w KQkq - 4 5"
+        },
         {
           "move_no": 6,
           "san": "d3",
@@ -7594,12 +7666,12 @@
       "family": "Bishops Opening",
       "name": "Bishops Opening Berlin Vienna Hybrid Variation",
       "color": "white",
-      "games": 39,
+      "games": 40,
       "win": 21,
       "draw": 1,
-      "loss": 17,
-      "score": 0.551,
-      "avg_wp_after_move10": 56.6,
+      "loss": 18,
+      "score": 0.537,
+      "avg_wp_after_move10": 56.5,
       "first_blunder_move_avg": 13.7,
       "common_mistakes": [
         {
@@ -7674,26 +7746,26 @@
       "family": "Van t Kruijs Opening",
       "name": "Van t Kruijs Opening",
       "color": "black",
-      "games": 16,
+      "games": 17,
       "win": 9,
       "draw": 1,
-      "loss": 6,
-      "score": 0.594,
-      "avg_wp_after_move10": 40.5,
-      "first_blunder_move_avg": 9.9,
+      "loss": 7,
+      "score": 0.559,
+      "avg_wp_after_move10": 41.7,
+      "first_blunder_move_avg": 10.1,
       "common_mistakes": []
     },
     {
       "family": "Closed Sicilian Defense",
       "name": "Closed Sicilian Defense Traditional Line",
       "color": "white",
-      "games": 15,
+      "games": 16,
       "win": 7,
       "draw": 1,
-      "loss": 7,
-      "score": 0.5,
-      "avg_wp_after_move10": 55.0,
-      "first_blunder_move_avg": 11.6,
+      "loss": 8,
+      "score": 0.469,
+      "avg_wp_after_move10": 52.0,
+      "first_blunder_move_avg": 11.5,
       "common_mistakes": [
         {
           "move_no": 6,
@@ -7783,6 +7855,19 @@
       "common_mistakes": []
     },
     {
+      "family": "Nimzowitsch Defense",
+      "name": "Nimzowitsch Defense",
+      "color": "white",
+      "games": 10,
+      "win": 6,
+      "draw": 1,
+      "loss": 3,
+      "score": 0.65,
+      "avg_wp_after_move10": 66.1,
+      "first_blunder_move_avg": 14.2,
+      "common_mistakes": []
+    },
+    {
       "family": "Owens Defense",
       "name": "Owens Defense",
       "color": "white",
@@ -7827,19 +7912,6 @@
       "score": 0.778,
       "avg_wp_after_move10": 69.5,
       "first_blunder_move_avg": 14.1,
-      "common_mistakes": []
-    },
-    {
-      "family": "Nimzowitsch Defense",
-      "name": "Nimzowitsch Defense",
-      "color": "white",
-      "games": 9,
-      "win": 5,
-      "draw": 1,
-      "loss": 3,
-      "score": 0.611,
-      "avg_wp_after_move10": 63.3,
-      "first_blunder_move_avg": 14.0,
       "common_mistakes": []
     },
     {
@@ -9288,6 +9360,19 @@
       "score": 0.0,
       "avg_wp_after_move10": 71.1,
       "first_blunder_move_avg": 13.0,
+      "common_mistakes": []
+    },
+    {
+      "family": "Caro Kann Defense",
+      "name": "Caro Kann Defense Classical Variation",
+      "color": "black",
+      "games": 1,
+      "win": 1,
+      "draw": 0,
+      "loss": 0,
+      "score": 1.0,
+      "avg_wp_after_move10": 70.0,
+      "first_blunder_move_avg": 14.0,
       "common_mistakes": []
     },
     {
