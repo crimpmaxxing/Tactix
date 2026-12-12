@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-11T22:01:46+08:00",
+  "generated": "2026-12-12T22:06:03+08:00",
   "username": "LHTN27",
   "totals": {
-    "games": 1468,
-    "blitz": 722,
+    "games": 1484,
+    "blitz": 738,
     "rapid": 746,
-    "win": 751,
+    "win": 759,
     "draw": 89,
-    "loss": 628
+    "loss": 636
   },
   "rating_history": [
     {
@@ -7349,37 +7349,117 @@
       "date": "2026-12-09",
       "time_class": "blitz",
       "rating": 916
+    },
+    {
+      "date": "2026-12-12",
+      "time_class": "blitz",
+      "rating": 924
+    },
+    {
+      "date": "2026-12-12",
+      "time_class": "blitz",
+      "rating": 916
+    },
+    {
+      "date": "2026-12-12",
+      "time_class": "blitz",
+      "rating": 908
+    },
+    {
+      "date": "2026-12-12",
+      "time_class": "blitz",
+      "rating": 901
+    },
+    {
+      "date": "2026-12-12",
+      "time_class": "blitz",
+      "rating": 893
+    },
+    {
+      "date": "2026-12-12",
+      "time_class": "blitz",
+      "rating": 901
+    },
+    {
+      "date": "2026-12-12",
+      "time_class": "blitz",
+      "rating": 909
+    },
+    {
+      "date": "2026-12-12",
+      "time_class": "blitz",
+      "rating": 917
+    },
+    {
+      "date": "2026-12-12",
+      "time_class": "blitz",
+      "rating": 909
+    },
+    {
+      "date": "2026-12-12",
+      "time_class": "blitz",
+      "rating": 901
+    },
+    {
+      "date": "2026-12-12",
+      "time_class": "blitz",
+      "rating": 909
+    },
+    {
+      "date": "2026-12-12",
+      "time_class": "blitz",
+      "rating": 917
+    },
+    {
+      "date": "2026-12-12",
+      "time_class": "blitz",
+      "rating": 908
+    },
+    {
+      "date": "2026-12-12",
+      "time_class": "blitz",
+      "rating": 916
+    },
+    {
+      "date": "2026-12-12",
+      "time_class": "blitz",
+      "rating": 908
+    },
+    {
+      "date": "2026-12-12",
+      "time_class": "blitz",
+      "rating": 916
     }
   ],
   "blunders": {
-    "per_game": 2.42,
+    "per_game": 2.43,
     "by_category": {
-      "hanging": 948,
-      "missed_threat": 427,
-      "missed_tactic": 941,
-      "endgame": 216,
-      "other": 1021
+      "hanging": 955,
+      "missed_threat": 434,
+      "missed_tactic": 964,
+      "endgame": 222,
+      "other": 1031
     },
-    "with_time_pressure": 203,
+    "with_time_pressure": 214,
     "by_phase": {
-      "opening": 693,
-      "middlegame": 2399,
-      "endgame": 461
+      "opening": 702,
+      "middlegame": 2433,
+      "endgame": 471
     },
-    "mistakes": 2979
+    "mistakes": 3029
   },
   "openings": [
     {
       "family": "Caro Kann Defense",
       "name": "Caro Kann Defense",
       "color": "black",
-      "games": 263,
+      "games": 265,
       "win": 134,
       "draw": 20,
-      "loss": 109,
-      "score": 0.548,
+      "loss": 111,
+      "score": 0.543,
       "avg_wp_after_move10": 48.1,
-      "first_blunder_move_avg": 12.8,
+      "first_blunder_move_avg": 12.9,
       "common_mistakes": [
         {
           "move_no": 3,
@@ -7422,13 +7502,13 @@
       "family": "Vienna Game",
       "name": "Vienna Game Falkbeer Vienna Gambit",
       "color": "white",
-      "games": 98,
-      "win": 54,
+      "games": 100,
+      "win": 56,
       "draw": 5,
       "loss": 39,
-      "score": 0.577,
+      "score": 0.585,
       "avg_wp_after_move10": 69.1,
-      "first_blunder_move_avg": 12.0,
+      "first_blunder_move_avg": 12.2,
       "common_mistakes": [
         {
           "move_no": 5,
@@ -7489,29 +7569,16 @@
       ]
     },
     {
-      "family": "Dutch Defense",
-      "name": "Dutch Defense",
-      "color": "black",
-      "games": 70,
-      "win": 32,
-      "draw": 3,
-      "loss": 35,
-      "score": 0.479,
-      "avg_wp_after_move10": 41.2,
-      "first_blunder_move_avg": 14.5,
-      "common_mistakes": []
-    },
-    {
       "family": "Vienna Game",
       "name": "Vienna Game",
       "color": "white",
-      "games": 69,
+      "games": 71,
       "win": 31,
       "draw": 5,
-      "loss": 33,
-      "score": 0.486,
-      "avg_wp_after_move10": 57.9,
-      "first_blunder_move_avg": 13.6,
+      "loss": 35,
+      "score": 0.472,
+      "avg_wp_after_move10": 58.0,
+      "first_blunder_move_avg": 13.9,
       "common_mistakes": [
         {
           "move_no": 24,
@@ -7542,6 +7609,19 @@
           "fen": "rnb1k1nr/pp1p1ppp/2p2q2/2b1p3/2B1P3/2N2N2/PPPP1PPP/R1BQK2R w KQkq - 2 5"
         }
       ]
+    },
+    {
+      "family": "Dutch Defense",
+      "name": "Dutch Defense",
+      "color": "black",
+      "games": 70,
+      "win": 32,
+      "draw": 3,
+      "loss": 35,
+      "score": 0.479,
+      "avg_wp_after_move10": 41.2,
+      "first_blunder_move_avg": 14.5,
+      "common_mistakes": []
     },
     {
       "family": "Vienna Game",
@@ -7596,12 +7676,12 @@
       "family": "Caro Kann Defense",
       "name": "Caro Kann Defense Exchange Variation",
       "color": "black",
-      "games": 57,
-      "win": 31,
+      "games": 58,
+      "win": 32,
       "draw": 2,
       "loss": 24,
-      "score": 0.561,
-      "avg_wp_after_move10": 51.8,
+      "score": 0.569,
+      "avg_wp_after_move10": 51.9,
       "first_blunder_move_avg": 15.9,
       "common_mistakes": [
         {
@@ -7624,13 +7704,13 @@
       "family": "Scandinavian Defense",
       "name": "Scandinavian Defense Mieses Kotrc Variation",
       "color": "white",
-      "games": 56,
-      "win": 31,
+      "games": 57,
+      "win": 32,
       "draw": 6,
       "loss": 19,
-      "score": 0.607,
-      "avg_wp_after_move10": 69.2,
-      "first_blunder_move_avg": 13.2,
+      "score": 0.614,
+      "avg_wp_after_move10": 69.6,
+      "first_blunder_move_avg": 13.3,
       "common_mistakes": [
         {
           "move_no": 5,
@@ -7666,13 +7746,13 @@
       "family": "Bishops Opening",
       "name": "Bishops Opening Berlin Vienna Hybrid Variation",
       "color": "white",
-      "games": 40,
+      "games": 41,
       "win": 21,
       "draw": 1,
-      "loss": 18,
-      "score": 0.537,
-      "avg_wp_after_move10": 56.5,
-      "first_blunder_move_avg": 13.7,
+      "loss": 19,
+      "score": 0.524,
+      "avg_wp_after_move10": 55.4,
+      "first_blunder_move_avg": 13.6,
       "common_mistakes": [
         {
           "move_no": 5,
@@ -7730,6 +7810,19 @@
       "common_mistakes": []
     },
     {
+      "family": "Van t Kruijs Opening",
+      "name": "Van t Kruijs Opening",
+      "color": "black",
+      "games": 18,
+      "win": 9,
+      "draw": 1,
+      "loss": 8,
+      "score": 0.528,
+      "avg_wp_after_move10": 41.5,
+      "first_blunder_move_avg": 9.9,
+      "common_mistakes": []
+    },
+    {
       "family": "French Defense",
       "name": "French Defense Queens Knight Variation",
       "color": "white",
@@ -7740,19 +7833,6 @@
       "score": 0.5,
       "avg_wp_after_move10": 43.0,
       "first_blunder_move_avg": 11.1,
-      "common_mistakes": []
-    },
-    {
-      "family": "Van t Kruijs Opening",
-      "name": "Van t Kruijs Opening",
-      "color": "black",
-      "games": 17,
-      "win": 9,
-      "draw": 1,
-      "loss": 7,
-      "score": 0.559,
-      "avg_wp_after_move10": 41.7,
-      "first_blunder_move_avg": 10.1,
       "common_mistakes": []
     },
     {
@@ -7803,6 +7883,19 @@
       "common_mistakes": []
     },
     {
+      "family": "Bishops Opening",
+      "name": "Bishops Opening Boi Variation",
+      "color": "white",
+      "games": 13,
+      "win": 9,
+      "draw": 0,
+      "loss": 4,
+      "score": 0.692,
+      "avg_wp_after_move10": 66.3,
+      "first_blunder_move_avg": 12.7,
+      "common_mistakes": []
+    },
+    {
       "family": "Queens Pawn Opening",
       "name": "Queens Pawn Opening Horwitz",
       "color": "black",
@@ -7813,19 +7906,6 @@
       "score": 0.615,
       "avg_wp_after_move10": 46.6,
       "first_blunder_move_avg": 12.4,
-      "common_mistakes": []
-    },
-    {
-      "family": "Bishops Opening",
-      "name": "Bishops Opening Boi Variation",
-      "color": "white",
-      "games": 12,
-      "win": 8,
-      "draw": 0,
-      "loss": 4,
-      "score": 0.667,
-      "avg_wp_after_move10": 63.4,
-      "first_blunder_move_avg": 13.2,
       "common_mistakes": []
     },
     {
@@ -8187,6 +8267,40 @@
       "common_mistakes": []
     },
     {
+      "family": "Caro Kann Defense",
+      "name": "Caro Kann Defense Two Knights Attack",
+      "color": "black",
+      "games": 5,
+      "win": 1,
+      "draw": 0,
+      "loss": 4,
+      "score": 0.2,
+      "avg_wp_after_move10": 45.7,
+      "first_blunder_move_avg": 19.6,
+      "common_mistakes": [
+        {
+          "move_no": 5,
+          "san": "e5",
+          "better_san": "Nc6",
+          "count": 2,
+          "fen": "rnbqkbnr/pp2pppp/8/2p5/3pP3/3P1N2/PPP1NPPP/R1BQKB1R b KQkq - 0 5"
+        }
+      ]
+    },
+    {
+      "family": "Dutch",
+      "name": "Dutch",
+      "color": "black",
+      "games": 5,
+      "win": 3,
+      "draw": 0,
+      "loss": 2,
+      "score": 0.6,
+      "avg_wp_after_move10": 56.0,
+      "first_blunder_move_avg": 17.8,
+      "common_mistakes": []
+    },
+    {
       "family": "Dutch Defense",
       "name": "Dutch Defense Classical Rubinstein Variation",
       "color": "black",
@@ -8265,32 +8379,6 @@
       "common_mistakes": []
     },
     {
-      "family": "Caro Kann Defense",
-      "name": "Caro Kann Defense Two Knights Attack",
-      "color": "black",
-      "games": 4,
-      "win": 0,
-      "draw": 0,
-      "loss": 4,
-      "score": 0.0,
-      "avg_wp_after_move10": 44.0,
-      "first_blunder_move_avg": 23.2,
-      "common_mistakes": []
-    },
-    {
-      "family": "Dutch",
-      "name": "Dutch",
-      "color": "black",
-      "games": 4,
-      "win": 2,
-      "draw": 0,
-      "loss": 2,
-      "score": 0.5,
-      "avg_wp_after_move10": 58.3,
-      "first_blunder_move_avg": 11.0,
-      "common_mistakes": []
-    },
-    {
       "family": "Dutch Defense",
       "name": "Dutch Defense Normal Variation",
       "color": "black",
@@ -8301,6 +8389,19 @@
       "score": 0.5,
       "avg_wp_after_move10": 45.8,
       "first_blunder_move_avg": 11.7,
+      "common_mistakes": []
+    },
+    {
+      "family": "French Defense",
+      "name": "French Defense Normal Variation",
+      "color": "white",
+      "games": 4,
+      "win": 2,
+      "draw": 0,
+      "loss": 2,
+      "score": 0.5,
+      "avg_wp_after_move10": 46.9,
+      "first_blunder_move_avg": 10.8,
       "common_mistakes": []
     },
     {
@@ -8551,6 +8652,19 @@
       "score": 0.667,
       "avg_wp_after_move10": 46.7,
       "first_blunder_move_avg": 19.7,
+      "common_mistakes": []
+    },
+    {
+      "family": "Grob Opening",
+      "name": "Grob Opening",
+      "color": "black",
+      "games": 3,
+      "win": 1,
+      "draw": 0,
+      "loss": 2,
+      "score": 0.333,
+      "avg_wp_after_move10": 62.9,
+      "first_blunder_move_avg": 10.0,
       "common_mistakes": []
     },
     {
@@ -8895,19 +9009,6 @@
       "common_mistakes": []
     },
     {
-      "family": "French Defense",
-      "name": "French Defense Normal Variation",
-      "color": "white",
-      "games": 2,
-      "win": 1,
-      "draw": 0,
-      "loss": 1,
-      "score": 0.5,
-      "avg_wp_after_move10": 51.7,
-      "first_blunder_move_avg": 13.0,
-      "common_mistakes": []
-    },
-    {
       "family": "Giuoco Piano Game",
       "name": "Giuoco Piano Game Giuoco Pianissimo Italian Four Knights Variation",
       "color": "white",
@@ -8918,19 +9019,6 @@
       "score": 0.75,
       "avg_wp_after_move10": 72.1,
       "first_blunder_move_avg": 16.0,
-      "common_mistakes": []
-    },
-    {
-      "family": "Grob Opening",
-      "name": "Grob Opening",
-      "color": "black",
-      "games": 2,
-      "win": 1,
-      "draw": 0,
-      "loss": 1,
-      "score": 0.5,
-      "avg_wp_after_move10": 54.4,
-      "first_blunder_move_avg": 11.0,
       "common_mistakes": []
     },
     {
