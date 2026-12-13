@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-12T22:06:05+08:00",
- "games": 1484,
- "games_with_eval": 1484,
+ "generated": "2026-12-13T12:34:50+08:00",
+ "games": 1485,
+ "games_with_eval": 1485,
  "totals": {
   "win": 759,
   "draw": 89,
-  "loss": 636
+  "loss": 637
  },
  "by_color": {
   "white": {
@@ -16,14 +16,14 @@
   "black": {
    "win": 370,
    "draw": 43,
-   "loss": 326
+   "loss": 327
   }
  },
  "by_time_class": {
   "blitz": {
    "win": 368,
    "draw": 31,
-   "loss": 339
+   "loss": 340
   },
   "rapid": {
    "win": 391,
@@ -38,7 +38,7 @@
   "棄局": 73
  },
  "loss_how": {
-  "將死": 478,
+  "將死": 479,
   "超時": 131,
   "認輸": 20,
   "棄局": 7
@@ -51,16 +51,16 @@
   "超時（子力不足）": 7
  },
  "big_advantage": {
-  "games": 1158,
+  "games": 1159,
   "win": 712,
   "draw": 71,
-  "loss": 375
+  "loss": 376
  },
  "big_disadvantage": {
-  "games": 1038,
+  "games": 1039,
   "win": 339,
   "draw": 76,
-  "loss": 623
+  "loss": 624
  },
  "accuracy": {
   "mean": 86.5,
@@ -124,28 +124,28 @@
    },
    {
     "month": "2026-12",
-    "games": 48,
-    "mean": 85.3
+    "games": 49,
+    "mean": 85.2
    }
   ]
  },
  "blunder_rate_by_move": [
   {
    "bucket": "1–10",
-   "moves": 14648,
-   "blunders": 702,
-   "per100": 4.79
+   "moves": 14658,
+   "blunders": 703,
+   "per100": 4.8
   },
   {
    "bucket": "11–20",
-   "moves": 13534,
-   "blunders": 1410,
+   "moves": 13544,
+   "blunders": 1411,
    "per100": 10.42
   },
   {
    "bucket": "21–30",
-   "moves": 10441,
-   "blunders": 875,
+   "moves": 10449,
+   "blunders": 876,
    "per100": 8.38
   },
   {
@@ -167,8 +167,8 @@
    "score": 0.648
   },
   "06–12": {
-   "games": 100,
-   "score": 0.48
+   "games": 101,
+   "score": 0.475
   },
   "12–18": {
    "games": 511,
@@ -189,7 +189,7 @@
    "score": 0.894
   },
   "±50": {
-   "games": 1404,
+   "games": 1405,
    "score": 0.541
   },
   "+50~+200": {
@@ -231,9 +231,9 @@
    "change_30d": 24
   },
   "blitz": {
-   "now": 916,
+   "now": 907,
    "peak": 947,
-   "change_30d": 20
+   "change_30d": 11
   }
  },
  "params": {

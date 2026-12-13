@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-12T22:06:03+08:00",
+  "generated": "2026-12-13T12:34:48+08:00",
   "username": "LHTN27",
   "totals": {
-    "games": 1484,
-    "blitz": 738,
+    "games": 1485,
+    "blitz": 739,
     "rapid": 746,
     "win": 759,
     "draw": 89,
-    "loss": 636
+    "loss": 637
   },
   "rating_history": [
     {
@@ -7429,24 +7429,29 @@
       "date": "2026-12-12",
       "time_class": "blitz",
       "rating": 916
+    },
+    {
+      "date": "2026-12-13",
+      "time_class": "blitz",
+      "rating": 907
     }
   ],
   "blunders": {
     "per_game": 2.43,
     "by_category": {
-      "hanging": 955,
-      "missed_threat": 434,
+      "hanging": 956,
+      "missed_threat": 435,
       "missed_tactic": 964,
       "endgame": 222,
-      "other": 1031
+      "other": 1032
     },
     "with_time_pressure": 214,
     "by_phase": {
-      "opening": 702,
-      "middlegame": 2433,
+      "opening": 703,
+      "middlegame": 2435,
       "endgame": 471
     },
-    "mistakes": 3029
+    "mistakes": 3031
   },
   "openings": [
     {
@@ -8155,6 +8160,19 @@
     },
     {
       "family": "Dutch Defense",
+      "name": "Dutch Defense Classical Rubinstein Variation",
+      "color": "black",
+      "games": 6,
+      "win": 1,
+      "draw": 1,
+      "loss": 4,
+      "score": 0.25,
+      "avg_wp_after_move10": 46.6,
+      "first_blunder_move_avg": 10.0,
+      "common_mistakes": []
+    },
+    {
+      "family": "Dutch Defense",
       "name": "Dutch Defense Classical Variation",
       "color": "black",
       "games": 6,
@@ -8298,19 +8316,6 @@
       "score": 0.6,
       "avg_wp_after_move10": 56.0,
       "first_blunder_move_avg": 17.8,
-      "common_mistakes": []
-    },
-    {
-      "family": "Dutch Defense",
-      "name": "Dutch Defense Classical Rubinstein Variation",
-      "color": "black",
-      "games": 5,
-      "win": 1,
-      "draw": 1,
-      "loss": 3,
-      "score": 0.3,
-      "avg_wp_after_move10": 50.7,
-      "first_blunder_move_avg": 10.2,
       "common_mistakes": []
     },
     {
