@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-17T22:04:37+08:00",
+  "generated": "2026-12-18T12:08:44+08:00",
   "username": "LHTN27",
   "totals": {
-    "games": 1524,
+    "games": 1526,
     "blitz": 772,
-    "rapid": 752,
-    "win": 780,
+    "rapid": 754,
+    "win": 781,
     "draw": 90,
-    "loss": 654
+    "loss": 655
   },
   "rating_history": [
     {
@@ -7629,24 +7629,34 @@
       "date": "2026-12-17",
       "time_class": "rapid",
       "rating": 1094
+    },
+    {
+      "date": "2026-12-17",
+      "time_class": "rapid",
+      "rating": 1083
+    },
+    {
+      "date": "2026-12-17",
+      "time_class": "rapid",
+      "rating": 1093
     }
   ],
   "blunders": {
     "per_game": 2.43,
     "by_category": {
-      "hanging": 982,
-      "missed_threat": 441,
+      "hanging": 984,
+      "missed_threat": 442,
       "missed_tactic": 990,
-      "endgame": 236,
+      "endgame": 237,
       "other": 1058
     },
     "with_time_pressure": 224,
     "by_phase": {
       "opening": 713,
-      "middlegame": 2504,
-      "endgame": 490
+      "middlegame": 2505,
+      "endgame": 493
     },
-    "mistakes": 3113
+    "mistakes": 3116
   },
   "openings": [
     {
@@ -7769,27 +7779,14 @@
       ]
     },
     {
-      "family": "Dutch Defense",
-      "name": "Dutch Defense",
-      "color": "black",
-      "games": 73,
-      "win": 33,
-      "draw": 3,
-      "loss": 37,
-      "score": 0.473,
-      "avg_wp_after_move10": 41.2,
-      "first_blunder_move_avg": 14.6,
-      "common_mistakes": []
-    },
-    {
       "family": "Vienna Game",
       "name": "Vienna Game",
       "color": "white",
-      "games": 73,
-      "win": 33,
+      "games": 74,
+      "win": 34,
       "draw": 5,
       "loss": 35,
-      "score": 0.486,
+      "score": 0.493,
       "avg_wp_after_move10": 57.8,
       "first_blunder_move_avg": 13.7,
       "common_mistakes": [
@@ -7829,6 +7826,19 @@
           "fen": "rnb1k1nr/pp1p1ppp/2p2q2/2b1p3/2B1P3/2N2N2/PPPP1PPP/R1BQK2R w KQkq - 2 5"
         }
       ]
+    },
+    {
+      "family": "Dutch Defense",
+      "name": "Dutch Defense",
+      "color": "black",
+      "games": 73,
+      "win": 33,
+      "draw": 3,
+      "loss": 37,
+      "score": 0.473,
+      "avg_wp_after_move10": 41.2,
+      "first_blunder_move_avg": 14.6,
+      "common_mistakes": []
     },
     {
       "family": "Vienna Game",
@@ -8639,6 +8649,19 @@
     },
     {
       "family": "Giuoco Piano Game",
+      "name": "Giuoco Piano Game Giuoco Pianissimo Italian Four Knights Canal",
+      "color": "white",
+      "games": 4,
+      "win": 2,
+      "draw": 0,
+      "loss": 2,
+      "score": 0.5,
+      "avg_wp_after_move10": 48.3,
+      "first_blunder_move_avg": 21.2,
+      "common_mistakes": []
+    },
+    {
+      "family": "Giuoco Piano Game",
       "name": "Giuoco Piano Game Giuoco Pianissimo Italian Four Knights Canal Variation",
       "color": "white",
       "games": 4,
@@ -8900,19 +8923,6 @@
       "score": 0.0,
       "avg_wp_after_move10": 29.9,
       "first_blunder_move_avg": 10.3,
-      "common_mistakes": []
-    },
-    {
-      "family": "Giuoco Piano Game",
-      "name": "Giuoco Piano Game Giuoco Pianissimo Italian Four Knights Canal",
-      "color": "white",
-      "games": 3,
-      "win": 2,
-      "draw": 0,
-      "loss": 1,
-      "score": 0.667,
-      "avg_wp_after_move10": 46.7,
-      "first_blunder_move_avg": 19.7,
       "common_mistakes": []
     },
     {
