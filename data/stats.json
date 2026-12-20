@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-19T22:01:36+08:00",
- "games": 1542,
- "games_with_eval": 1542,
+ "generated": "2026-12-20T22:03:57+08:00",
+ "games": 1543,
+ "games_with_eval": 1543,
  "totals": {
-  "win": 787,
+  "win": 788,
   "draw": 90,
   "loss": 665
  },
@@ -14,14 +14,14 @@
    "loss": 322
   },
   "black": {
-   "win": 381,
+   "win": 382,
    "draw": 44,
    "loss": 343
   }
  },
  "by_time_class": {
   "blitz": {
-   "win": 392,
+   "win": 393,
    "draw": 31,
    "loss": 365
   },
@@ -34,7 +34,7 @@
  "win_how": {
   "認輸": 352,
   "將死": 272,
-  "超時": 87,
+  "超時": 88,
   "棄局": 76
  },
  "loss_how": {
@@ -57,8 +57,8 @@
   "loss": 397
  },
  "big_disadvantage": {
-  "games": 1081,
-  "win": 352,
+  "games": 1082,
+  "win": 353,
   "draw": 77,
   "loss": 652
  },
@@ -124,35 +124,35 @@
    },
    {
     "month": "2026-12",
-    "games": 106,
-    "mean": 86.5
+    "games": 107,
+    "mean": 86.4
    }
   ]
  },
  "blunder_rate_by_move": [
   {
    "bucket": "1–10",
-   "moves": 15228,
+   "moves": 15238,
    "blunders": 716,
    "per100": 4.7
   },
   {
    "bucket": "11–20",
-   "moves": 14097,
-   "blunders": 1466,
+   "moves": 14107,
+   "blunders": 1467,
    "per100": 10.4
   },
   {
    "bucket": "21–30",
-   "moves": 10896,
-   "blunders": 910,
+   "moves": 10906,
+   "blunders": 911,
    "per100": 8.35
   },
   {
    "bucket": "31–40",
-   "moves": 6858,
-   "blunders": 383,
-   "per100": 5.58
+   "moves": 6864,
+   "blunders": 384,
+   "per100": 5.59
   },
   {
    "bucket": "41+",
@@ -175,7 +175,7 @@
    "score": 0.537
   },
   "18–24": {
-   "games": 822,
+   "games": 823,
    "score": 0.538
   }
  },
@@ -189,8 +189,8 @@
    "score": 0.897
   },
   "±50": {
-   "games": 1459,
-   "score": 0.539
+   "games": 1460,
+   "score": 0.54
   },
   "+50~+200": {
    "games": 39,
@@ -228,12 +228,12 @@
   "rapid": {
    "now": 1093,
    "peak": 1094,
-   "change_30d": 34
+   "change_30d": 47
   },
   "blitz": {
-   "now": 900,
+   "now": 908,
    "peak": 950,
-   "change_30d": -22
+   "change_30d": 1
   }
  },
  "params": {

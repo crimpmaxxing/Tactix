@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-19T22:01:33+08:00",
+  "generated": "2026-12-20T22:03:54+08:00",
   "username": "LHTN27",
   "totals": {
-    "games": 1542,
-    "blitz": 788,
+    "games": 1543,
+    "blitz": 789,
     "rapid": 754,
-    "win": 787,
+    "win": 788,
     "draw": 90,
     "loss": 665
   },
@@ -7719,24 +7719,29 @@
       "date": "2026-12-18",
       "time_class": "blitz",
       "rating": 900
+    },
+    {
+      "date": "2026-12-20",
+      "time_class": "blitz",
+      "rating": 908
     }
   ],
   "blunders": {
     "per_game": 2.43,
     "by_category": {
-      "hanging": 993,
-      "missed_threat": 445,
+      "hanging": 994,
+      "missed_threat": 446,
       "missed_tactic": 995,
       "endgame": 237,
-      "other": 1074
+      "other": 1075
     },
     "with_time_pressure": 226,
     "by_phase": {
       "opening": 716,
-      "middlegame": 2533,
+      "middlegame": 2536,
       "endgame": 495
     },
-    "mistakes": 3146
+    "mistakes": 3152
   },
   "openings": [
     {
@@ -7859,6 +7864,19 @@
       ]
     },
     {
+      "family": "Dutch Defense",
+      "name": "Dutch Defense",
+      "color": "black",
+      "games": 75,
+      "win": 35,
+      "draw": 3,
+      "loss": 37,
+      "score": 0.487,
+      "avg_wp_after_move10": 41.3,
+      "first_blunder_move_avg": 14.6,
+      "common_mistakes": []
+    },
+    {
       "family": "Vienna Game",
       "name": "Vienna Game",
       "color": "white",
@@ -7906,19 +7924,6 @@
           "fen": "rnb1k1nr/pp1p1ppp/2p2q2/2b1p3/2B1P3/2N2N2/PPPP1PPP/R1BQK2R w KQkq - 2 5"
         }
       ]
-    },
-    {
-      "family": "Dutch Defense",
-      "name": "Dutch Defense",
-      "color": "black",
-      "games": 74,
-      "win": 34,
-      "draw": 3,
-      "loss": 37,
-      "score": 0.48,
-      "avg_wp_after_move10": 41.3,
-      "first_blunder_move_avg": 14.6,
-      "common_mistakes": []
     },
     {
       "family": "Vienna Game",
