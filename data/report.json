@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-20T22:03:54+08:00",
+  "generated": "2026-12-21T22:04:20+08:00",
   "username": "LHTN27",
   "totals": {
-    "games": 1543,
-    "blitz": 789,
+    "games": 1548,
+    "blitz": 794,
     "rapid": 754,
-    "win": 788,
+    "win": 789,
     "draw": 90,
-    "loss": 665
+    "loss": 669
   },
   "rating_history": [
     {
@@ -7724,35 +7724,60 @@
       "date": "2026-12-20",
       "time_class": "blitz",
       "rating": 908
+    },
+    {
+      "date": "2026-12-21",
+      "time_class": "blitz",
+      "rating": 900
+    },
+    {
+      "date": "2026-12-21",
+      "time_class": "blitz",
+      "rating": 892
+    },
+    {
+      "date": "2026-12-21",
+      "time_class": "blitz",
+      "rating": 884
+    },
+    {
+      "date": "2026-12-21",
+      "time_class": "blitz",
+      "rating": 876
+    },
+    {
+      "date": "2026-12-21",
+      "time_class": "blitz",
+      "rating": 884
     }
   ],
   "blunders": {
     "per_game": 2.43,
     "by_category": {
-      "hanging": 994,
+      "hanging": 1002,
       "missed_threat": 446,
-      "missed_tactic": 995,
+      "missed_tactic": 1001,
       "endgame": 237,
-      "other": 1075
+      "other": 1079
     },
-    "with_time_pressure": 226,
+    "with_time_pressure": 230,
     "by_phase": {
-      "opening": 716,
-      "middlegame": 2536,
+      "opening": 717,
+      "middlegame": 2553,
       "endgame": 495
     },
-    "mistakes": 3152
+    "mistakes": 3167
   },
   "openings": [
     {
       "family": "Caro Kann Defense",
       "name": "Caro Kann Defense",
       "color": "black",
-      "games": 271,
+      "games": 272,
       "win": 136,
       "draw": 21,
-      "loss": 114,
-      "score": 0.541,
+      "loss": 115,
+      "score": 0.539,
       "avg_wp_after_move10": 48.5,
       "first_blunder_move_avg": 13.1,
       "common_mistakes": [
@@ -7864,35 +7889,22 @@
       ]
     },
     {
-      "family": "Dutch Defense",
-      "name": "Dutch Defense",
-      "color": "black",
-      "games": 75,
-      "win": 35,
-      "draw": 3,
-      "loss": 37,
-      "score": 0.487,
-      "avg_wp_after_move10": 41.3,
-      "first_blunder_move_avg": 14.6,
-      "common_mistakes": []
-    },
-    {
       "family": "Vienna Game",
       "name": "Vienna Game",
       "color": "white",
-      "games": 75,
-      "win": 34,
+      "games": 76,
+      "win": 35,
       "draw": 5,
       "loss": 36,
-      "score": 0.487,
-      "avg_wp_after_move10": 58.1,
+      "score": 0.493,
+      "avg_wp_after_move10": 58.5,
       "first_blunder_move_avg": 13.6,
       "common_mistakes": [
         {
           "move_no": 3,
-          "san": "f4",
+          "san": "f3",
           "better_san": "Nxd5",
-          "count": 2,
+          "count": 3,
           "fen": "rnbqkbnr/ppp2ppp/8/3pp3/4P3/2N5/PPPP1PPP/R1BQKBNR w KQkq - 0 3"
         },
         {
@@ -7926,16 +7938,29 @@
       ]
     },
     {
+      "family": "Dutch Defense",
+      "name": "Dutch Defense",
+      "color": "black",
+      "games": 75,
+      "win": 35,
+      "draw": 3,
+      "loss": 37,
+      "score": 0.487,
+      "avg_wp_after_move10": 41.3,
+      "first_blunder_move_avg": 14.6,
+      "common_mistakes": []
+    },
+    {
       "family": "Vienna Game",
       "name": "Vienna Game Max Lange Defense",
       "color": "white",
-      "games": 64,
+      "games": 65,
       "win": 40,
       "draw": 3,
-      "loss": 21,
-      "score": 0.648,
-      "avg_wp_after_move10": 54.0,
-      "first_blunder_move_avg": 9.2,
+      "loss": 22,
+      "score": 0.638,
+      "avg_wp_after_move10": 53.9,
+      "first_blunder_move_avg": 9.3,
       "common_mistakes": [
         {
           "move_no": 4,
@@ -8128,13 +8153,13 @@
       "family": "Van t Kruijs Opening",
       "name": "Van t Kruijs Opening",
       "color": "black",
-      "games": 18,
+      "games": 19,
       "win": 9,
       "draw": 1,
-      "loss": 8,
-      "score": 0.528,
-      "avg_wp_after_move10": 41.5,
-      "first_blunder_move_avg": 9.9,
+      "loss": 9,
+      "score": 0.5,
+      "avg_wp_after_move10": 42.1,
+      "first_blunder_move_avg": 9.8,
       "common_mistakes": []
     },
     {
@@ -8310,6 +8335,27 @@
       "common_mistakes": []
     },
     {
+      "family": "Vienna Game",
+      "name": "Vienna Game Omaha Gambit",
+      "color": "white",
+      "games": 9,
+      "win": 2,
+      "draw": 0,
+      "loss": 7,
+      "score": 0.222,
+      "avg_wp_after_move10": 60.0,
+      "first_blunder_move_avg": 13.3,
+      "common_mistakes": [
+        {
+          "move_no": 23,
+          "san": "Qh3",
+          "better_san": "Qh4",
+          "count": 2,
+          "fen": "4r3/p2q1kp1/n1pP1pb1/1p5Q/3P1B2/2P2N2/P5PP/R5K1 w - - 2 23"
+        }
+      ]
+    },
+    {
       "family": "Caro Kann Defense",
       "name": "Caro Kann Defense Two Knights Mindeno Variation",
       "color": "black",
@@ -8368,27 +8414,6 @@
       "avg_wp_after_move10": 79.4,
       "first_blunder_move_avg": 15.6,
       "common_mistakes": []
-    },
-    {
-      "family": "Vienna Game",
-      "name": "Vienna Game Omaha Gambit",
-      "color": "white",
-      "games": 8,
-      "win": 2,
-      "draw": 0,
-      "loss": 6,
-      "score": 0.25,
-      "avg_wp_after_move10": 56.5,
-      "first_blunder_move_avg": 13.6,
-      "common_mistakes": [
-        {
-          "move_no": 23,
-          "san": "Qh3",
-          "better_san": "Qh4",
-          "count": 2,
-          "fen": "4r3/p2q1kp1/n1pP1pb1/1p5Q/3P1B2/2P2N2/P5PP/R5K1 w - - 2 23"
-        }
-      ]
     },
     {
       "family": "Alekhines Defense",
