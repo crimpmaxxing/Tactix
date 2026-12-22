@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-21T22:04:20+08:00",
+  "generated": "2026-12-22T22:04:50+08:00",
   "username": "LHTN27",
   "totals": {
-    "games": 1548,
-    "blitz": 794,
+    "games": 1553,
+    "blitz": 799,
     "rapid": 754,
-    "win": 789,
-    "draw": 90,
-    "loss": 669
+    "win": 791,
+    "draw": 91,
+    "loss": 671
   },
   "rating_history": [
     {
@@ -7749,24 +7749,49 @@
       "date": "2026-12-21",
       "time_class": "blitz",
       "rating": 884
+    },
+    {
+      "date": "2026-12-22",
+      "time_class": "blitz",
+      "rating": 884
+    },
+    {
+      "date": "2026-12-22",
+      "time_class": "blitz",
+      "rating": 892
+    },
+    {
+      "date": "2026-12-22",
+      "time_class": "blitz",
+      "rating": 884
+    },
+    {
+      "date": "2026-12-22",
+      "time_class": "blitz",
+      "rating": 876
+    },
+    {
+      "date": "2026-12-22",
+      "time_class": "blitz",
+      "rating": 884
     }
   ],
   "blunders": {
     "per_game": 2.43,
     "by_category": {
-      "hanging": 1002,
+      "hanging": 1005,
       "missed_threat": 446,
-      "missed_tactic": 1001,
+      "missed_tactic": 1005,
       "endgame": 237,
-      "other": 1079
+      "other": 1083
     },
-    "with_time_pressure": 230,
+    "with_time_pressure": 231,
     "by_phase": {
-      "opening": 717,
-      "middlegame": 2553,
+      "opening": 720,
+      "middlegame": 2561,
       "endgame": 495
     },
-    "mistakes": 3167
+    "mistakes": 3175
   },
   "openings": [
     {
@@ -7954,19 +7979,19 @@
       "family": "Vienna Game",
       "name": "Vienna Game Max Lange Defense",
       "color": "white",
-      "games": 65,
-      "win": 40,
+      "games": 67,
+      "win": 41,
       "draw": 3,
-      "loss": 22,
-      "score": 0.638,
-      "avg_wp_after_move10": 53.9,
+      "loss": 23,
+      "score": 0.634,
+      "avg_wp_after_move10": 53.2,
       "first_blunder_move_avg": 9.3,
       "common_mistakes": [
         {
           "move_no": 4,
           "san": "f4",
           "better_san": "d3",
-          "count": 12,
+          "count": 14,
           "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/2N5/PPPP1PPP/R1BQK1NR w KQkq - 4 4"
         },
         {
@@ -7975,6 +8000,13 @@
           "better_san": "Nd5",
           "count": 4,
           "fen": "r1b1k1nr/pppp1ppp/2n2q2/2b1p3/2B1P1Q1/2N5/PPPP1PPP/R1B1K1NR w KQkq - 6 5"
+        },
+        {
+          "move_no": 6,
+          "san": "d3",
+          "better_san": "d4",
+          "count": 2,
+          "fen": "r1bqk2r/pppp1ppp/2n2n2/2b5/2B1Pp2/2N2N2/PPPP2PP/R1BQK2R w KQkq - 2 6"
         },
         {
           "move_no": 4,
@@ -7989,13 +8021,6 @@
           "better_san": "d4",
           "count": 2,
           "fen": "r1bq1knQ/ppp2p1p/2n5/2b1p3/2p1P3/2N5/PPPP1PPP/R1B1K1NR w KQ - 1 7"
-        },
-        {
-          "move_no": 4,
-          "san": "Qg4",
-          "better_san": "Nf3",
-          "count": 2,
-          "fen": "r1bqk1nr/ppppbppp/2n5/4p3/2B1P3/2N5/PPPP1PPP/R1BQK1NR w KQkq - 4 4"
         }
       ]
     },
@@ -8003,11 +8028,11 @@
       "family": "Caro Kann Defense",
       "name": "Caro Kann Defense Exchange Variation",
       "color": "black",
-      "games": 61,
+      "games": 62,
       "win": 34,
-      "draw": 2,
+      "draw": 3,
       "loss": 25,
-      "score": 0.574,
+      "score": 0.573,
       "avg_wp_after_move10": 51.6,
       "first_blunder_move_avg": 15.7,
       "common_mistakes": [
@@ -8101,13 +8126,13 @@
       "family": "Caro Kann Defense",
       "name": "Caro Kann Defense",
       "color": "white",
-      "games": 32,
-      "win": 15,
+      "games": 33,
+      "win": 16,
       "draw": 3,
       "loss": 14,
-      "score": 0.516,
-      "avg_wp_after_move10": 55.8,
-      "first_blunder_move_avg": 14.2,
+      "score": 0.53,
+      "avg_wp_after_move10": 55.7,
+      "first_blunder_move_avg": 13.8,
       "common_mistakes": []
     },
     {
@@ -9220,6 +9245,19 @@
     {
       "family": "Caro Kann Defense",
       "name": "Caro Kann Defense Advance Variation",
+      "color": "black",
+      "games": 2,
+      "win": 0,
+      "draw": 0,
+      "loss": 2,
+      "score": 0.0,
+      "avg_wp_after_move10": 50.5,
+      "first_blunder_move_avg": 14.0,
+      "common_mistakes": []
+    },
+    {
+      "family": "Caro Kann Defense",
+      "name": "Caro Kann Defense Advance Variation",
       "color": "white",
       "games": 2,
       "win": 2,
@@ -9860,19 +9898,6 @@
       "score": 1.0,
       "avg_wp_after_move10": 65.7,
       "first_blunder_move_avg": 11.0,
-      "common_mistakes": []
-    },
-    {
-      "family": "Caro Kann Defense",
-      "name": "Caro Kann Defense Advance Variation",
-      "color": "black",
-      "games": 1,
-      "win": 0,
-      "draw": 0,
-      "loss": 1,
-      "score": 0.0,
-      "avg_wp_after_move10": 71.1,
-      "first_blunder_move_avg": 13.0,
       "common_mistakes": []
     },
     {
