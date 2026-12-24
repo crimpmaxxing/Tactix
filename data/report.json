@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-23T22:04:36+08:00",
+  "generated": "2026-12-24T22:06:21+08:00",
   "username": "LHTN27",
   "totals": {
-    "games": 1564,
-    "blitz": 810,
+    "games": 1567,
+    "blitz": 813,
     "rapid": 754,
-    "win": 799,
+    "win": 801,
     "draw": 91,
-    "loss": 674
+    "loss": 675
   },
   "rating_history": [
     {
@@ -7829,24 +7829,39 @@
       "date": "2026-12-23",
       "time_class": "blitz",
       "rating": 924
+    },
+    {
+      "date": "2026-12-24",
+      "time_class": "blitz",
+      "rating": 932
+    },
+    {
+      "date": "2026-12-24",
+      "time_class": "blitz",
+      "rating": 924
+    },
+    {
+      "date": "2026-12-24",
+      "time_class": "blitz",
+      "rating": 932
     }
   ],
   "blunders": {
-    "per_game": 2.43,
+    "per_game": 2.42,
     "by_category": {
-      "hanging": 1006,
+      "hanging": 1008,
       "missed_threat": 450,
-      "missed_tactic": 1011,
+      "missed_tactic": 1012,
       "endgame": 237,
-      "other": 1089
+      "other": 1090
     },
     "with_time_pressure": 232,
     "by_phase": {
       "opening": 723,
-      "middlegame": 2574,
+      "middlegame": 2578,
       "endgame": 496
     },
-    "mistakes": 3199
+    "mistakes": 3202
   },
   "openings": [
     {
@@ -7972,11 +7987,11 @@
       "family": "Dutch Defense",
       "name": "Dutch Defense",
       "color": "black",
-      "games": 77,
+      "games": 78,
       "win": 35,
       "draw": 3,
-      "loss": 39,
-      "score": 0.474,
+      "loss": 40,
+      "score": 0.468,
       "avg_wp_after_move10": 41.6,
       "first_blunder_move_avg": 14.8,
       "common_mistakes": []
@@ -9272,6 +9287,19 @@
       "common_mistakes": []
     },
     {
+      "family": "Van t Kruijs Opening",
+      "name": "Van t Kruijs Opening",
+      "color": "white",
+      "games": 3,
+      "win": 2,
+      "draw": 0,
+      "loss": 1,
+      "score": 0.667,
+      "avg_wp_after_move10": 49.9,
+      "first_blunder_move_avg": 19.5,
+      "common_mistakes": []
+    },
+    {
       "family": "Anderssen Opening",
       "name": "Anderssen Opening",
       "color": "black",
@@ -9684,6 +9712,19 @@
     },
     {
       "family": "Reti Opening",
+      "name": "Reti Opening Queenside Fianchetto Variation",
+      "color": "white",
+      "games": 2,
+      "win": 1,
+      "draw": 0,
+      "loss": 1,
+      "score": 0.5,
+      "avg_wp_after_move10": 68.5,
+      "first_blunder_move_avg": 18.0,
+      "common_mistakes": []
+    },
+    {
+      "family": "Reti Opening",
       "name": "Reti Opening Reti Gambit Declined Advance Variation",
       "color": "black",
       "games": 2,
@@ -9784,19 +9825,6 @@
       "score": 1.0,
       "avg_wp_after_move10": 47.8,
       "first_blunder_move_avg": 5.0,
-      "common_mistakes": []
-    },
-    {
-      "family": "Van t Kruijs Opening",
-      "name": "Van t Kruijs Opening",
-      "color": "white",
-      "games": 2,
-      "win": 1,
-      "draw": 0,
-      "loss": 1,
-      "score": 0.5,
-      "avg_wp_after_move10": 49.4,
-      "first_blunder_move_avg": 23.0,
       "common_mistakes": []
     },
     {
@@ -10902,19 +10930,6 @@
       "score": 1.0,
       "avg_wp_after_move10": 63.7,
       "first_blunder_move_avg": null,
-      "common_mistakes": []
-    },
-    {
-      "family": "Reti Opening",
-      "name": "Reti Opening Queenside Fianchetto Variation",
-      "color": "white",
-      "games": 1,
-      "win": 0,
-      "draw": 0,
-      "loss": 1,
-      "score": 0.0,
-      "avg_wp_after_move10": 39.5,
-      "first_blunder_move_avg": 18.0,
       "common_mistakes": []
     },
     {
