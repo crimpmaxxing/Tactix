@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-24T22:06:21+08:00",
+  "generated": "2026-12-25T22:04:54+08:00",
   "username": "LHTN27",
   "totals": {
-    "games": 1567,
-    "blitz": 813,
+    "games": 1571,
+    "blitz": 817,
     "rapid": 754,
-    "win": 801,
-    "draw": 91,
-    "loss": 675
+    "win": 803,
+    "draw": 92,
+    "loss": 676
   },
   "rating_history": [
     {
@@ -7844,24 +7844,44 @@
       "date": "2026-12-24",
       "time_class": "blitz",
       "rating": 932
+    },
+    {
+      "date": "2026-12-25",
+      "time_class": "blitz",
+      "rating": 924
+    },
+    {
+      "date": "2026-12-25",
+      "time_class": "blitz",
+      "rating": 924
+    },
+    {
+      "date": "2026-12-25",
+      "time_class": "blitz",
+      "rating": 932
+    },
+    {
+      "date": "2026-12-25",
+      "time_class": "blitz",
+      "rating": 940
     }
   ],
   "blunders": {
     "per_game": 2.42,
     "by_category": {
-      "hanging": 1008,
-      "missed_threat": 450,
-      "missed_tactic": 1012,
+      "hanging": 1011,
+      "missed_threat": 451,
+      "missed_tactic": 1013,
       "endgame": 237,
-      "other": 1090
+      "other": 1094
     },
-    "with_time_pressure": 232,
+    "with_time_pressure": 233,
     "by_phase": {
       "opening": 723,
-      "middlegame": 2578,
+      "middlegame": 2587,
       "endgame": 496
     },
-    "mistakes": 3202
+    "mistakes": 3213
   },
   "openings": [
     {
@@ -8261,12 +8281,12 @@
       "family": "Sicilian Defense",
       "name": "Sicilian Defense Bowdler Attack",
       "color": "white",
-      "games": 17,
+      "games": 18,
       "win": 9,
-      "draw": 0,
+      "draw": 1,
       "loss": 8,
-      "score": 0.529,
-      "avg_wp_after_move10": 66.0,
+      "score": 0.528,
+      "avg_wp_after_move10": 65.6,
       "first_blunder_move_avg": 14.7,
       "common_mistakes": []
     },
@@ -8274,12 +8294,12 @@
       "family": "Closed Sicilian Defense",
       "name": "Closed Sicilian Defense Traditional Line",
       "color": "white",
-      "games": 16,
-      "win": 7,
+      "games": 17,
+      "win": 8,
       "draw": 1,
       "loss": 8,
-      "score": 0.469,
-      "avg_wp_after_move10": 52.0,
+      "score": 0.5,
+      "avg_wp_after_move10": 52.1,
       "first_blunder_move_avg": 11.5,
       "common_mistakes": [
         {
@@ -8404,6 +8424,19 @@
       "common_mistakes": []
     },
     {
+      "family": "Caro Kann Defense",
+      "name": "Caro Kann Defense Advance Short Variation with",
+      "color": "black",
+      "games": 9,
+      "win": 4,
+      "draw": 0,
+      "loss": 5,
+      "score": 0.444,
+      "avg_wp_after_move10": 46.4,
+      "first_blunder_move_avg": 17.7,
+      "common_mistakes": []
+    },
+    {
       "family": "French Defense",
       "name": "French Defense Knight Variation",
       "color": "white",
@@ -8449,19 +8482,6 @@
           "fen": "4r3/p2q1kp1/n1pP1pb1/1p5Q/3P1B2/2P2N2/P5PP/R5K1 w - - 2 23"
         }
       ]
-    },
-    {
-      "family": "Caro Kann Defense",
-      "name": "Caro Kann Defense Advance Short Variation with",
-      "color": "black",
-      "games": 8,
-      "win": 4,
-      "draw": 0,
-      "loss": 4,
-      "score": 0.5,
-      "avg_wp_after_move10": 46.1,
-      "first_blunder_move_avg": 17.0,
-      "common_mistakes": []
     },
     {
       "family": "Caro Kann Defense",
@@ -9222,6 +9242,19 @@
       "common_mistakes": []
     },
     {
+      "family": "Queens Pawn Opening",
+      "name": "Queens Pawn Opening",
+      "color": "black",
+      "games": 3,
+      "win": 3,
+      "draw": 0,
+      "loss": 0,
+      "score": 1.0,
+      "avg_wp_after_move10": 63.6,
+      "first_blunder_move_avg": 8.5,
+      "common_mistakes": []
+    },
+    {
       "family": "Saragossa Opening",
       "name": "Saragossa Opening",
       "color": "black",
@@ -9617,19 +9650,6 @@
       "score": 0.0,
       "avg_wp_after_move10": 23.8,
       "first_blunder_move_avg": 12.5,
-      "common_mistakes": []
-    },
-    {
-      "family": "Queens Pawn Opening",
-      "name": "Queens Pawn Opening",
-      "color": "black",
-      "games": 2,
-      "win": 2,
-      "draw": 0,
-      "loss": 0,
-      "score": 1.0,
-      "avg_wp_after_move10": 58.9,
-      "first_blunder_move_avg": 3.0,
       "common_mistakes": []
     },
     {
